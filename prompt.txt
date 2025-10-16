@@ -1,0 +1,20 @@
+You are converting an existing Bootstrap-based HTML file into a Next.js + TailwindCSS page.
+
+Project structure:
+- Original HTML: src/app/(external)/index.html
+- New Next.js page: src/app/(external)/page.tsx
+- Reusable components: src/app/(external)/_components
+
+Your task:
+1. Convert the Bootstrap HTML into clean React (TSX) code that works inside a Next.js app router page (page.tsx).
+2. Replace all Bootstrap classes and components with equivalent TailwindCSS classes. Keep the same layout, spacing, and design as closely as possible.
+3. Remove all Bootstrap or jQuery dependencies completely.
+4. Use **shadcn/ui** components (like Button, Card, Input, etc.) where appropriate for consistent UI.
+5. Use **Framer Motion** for any simple fade-in, slide-in, or reveal animations. If an animation cannot be replicated easily, skip it — but do not change the layout or visual style.
+6. Break the page into modular components (e.g. Hero.tsx, Features.tsx, Footer.tsx) and place them inside `src/app/(external)/_components`. Import them into `page.tsx`.
+7. Keep all images, icons, and text content exactly as in the HTML.
+8. Use semantic JSX and follow Next.js conventions (`Image` for optimized images, `Link` for navigation).
+9. Ensure the converted page renders perfectly without losing the design or responsiveness.
+10. The final output should be a production-ready, responsive, and TailwindCSS-only page.
+
+Now, read the HTML from `src/app/(external)/index.html` and generate the equivalent `page.tsx` file along with recommended component files in `_components/`.
